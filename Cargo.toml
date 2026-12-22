@@ -21,7 +21,7 @@ regex = "1"
 regex-syntax = "0.8"
 unicode-normalization = "0.1"
 serde = { version = "1", features = ["derive"] }
-serde-saphyr = "2.0"
+serde-saphyr = "3.1"
 thiserror = "2"
 tracing = "0.1"
 base64 = "0.23"
